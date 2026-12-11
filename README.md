@@ -99,6 +99,3 @@ The selected model was applied to 14,832 pending leads.
 
 The project successfully developed a machine learning-based lead conversion prediction system. Random Forest demonstrated the best overall performance among the evaluated models. The system can support data-driven sales decisions and effective lead prioritization.
 
-## Author
-
-Aditha Shaju
